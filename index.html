@@ -1,0 +1,541 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow" data-podglad>
+<title>Szkolenia dla szefów kuchni i kucharzy | ChefSapiens Rafał Grzegorzek</title>
+<meta name="description" content="Warsztaty kulinarne w Twoim lokalu, szkolenia online na żywo i mentoring dla szefów kuchni i kucharzy. ChefSapiens, Rafał Grzegorzek, Szczawno-Zdrój.">
+<meta property="og:title" content="ChefSapiens - szkolenia dla szefów kuchni i kucharzy">
+<meta property="og:description" content="Warsztaty w Twoim lokalu, szkolenia online i mentoring. Rafał Grzegorzek.">
+<meta property="og:image" content="img/og.jpg">
+<meta name="theme-color" content="#1A1A1A">
+<link rel="icon" href="img/znak.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/poppins-latin-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/poppins-latin-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" type="image/webp" media="(max-width: 767px)" imagesrcset="img/hero-tel-720.webp 720w, img/hero-tel-1080.webp 1080w, img/hero-tel-1500.webp 1500w" imagesizes="160vw" fetchpriority="high">
+<link rel="preload" as="image" type="image/webp" media="(min-width: 768px)" imagesrcset="img/hero-1280.webp 1280w, img/hero-1920.webp 1920w, img/hero-2560.webp 2560w, img/hero-3024.webp 3024w" imagesizes="100vw" fetchpriority="high">
+<style>
+@font-face{font-family:Poppins;font-style:normal;font-weight:400;font-display:swap;src:url(fonts/poppins-latin-400.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Poppins;font-style:normal;font-weight:400;font-display:swap;src:url(fonts/poppins-latin-ext-400.woff2) format("woff2");unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:Poppins;font-style:normal;font-weight:600;font-display:swap;src:url(fonts/poppins-latin-600.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Poppins;font-style:normal;font-weight:600;font-display:swap;src:url(fonts/poppins-latin-ext-600.woff2) format("woff2");unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+:root{--ink:#1A1A1A;--miedz:#D29B62;--miedz-c:#8E5A27;--szary:#F2F3F5;--linia:#E1E3E7;--tekst:#3B3D42;--hdr:80px;--kreska:3px}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:var(--hdr)}
+body{margin:0;font:400 17px/1.65 Poppins,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--tekst);background:#fff;overflow-x:hidden}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--miedz-c)}
+h1,h2,h3{font-weight:600;color:var(--ink);line-height:1.15;margin:0 0 .5em;letter-spacing:-.01em}
+h2{font-size:clamp(28px,3.4vw,46px)}
+h3{font-size:clamp(19px,1.6vw,22px)}
+p{margin:0 0 1em}
+.wrap{width:min(1320px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;min-height:52px;padding:0 26px;border-radius:4px;font:600 16px/1 Poppins,sans-serif;text-decoration:none;border:2px solid transparent;transition:background .2s,color .2s,border-color .2s;cursor:pointer;white-space:nowrap}
+.btn-m{background:var(--miedz);color:var(--ink)}
+.btn-m:hover{background:#E0AD78}
+.btn-o{border-color:rgba(255,255,255,.85);color:#fff}
+.btn-o:hover{background:#fff;color:var(--ink)}
+.btn-c{background:var(--ink);color:#fff}
+.btn-c:hover{background:#000}
+/* naglowek */
+.hdr{position:sticky;top:0;z-index:50;background:#fff;height:var(--hdr);border-bottom:1px solid transparent;transition:border-color .2s,box-shadow .2s}
+.hdr.cien{border-color:var(--linia);box-shadow:0 6px 24px rgba(0,0,0,.06)}
+.hdr .wrap{height:100%;display:flex;align-items:center;gap:28px}
+.logo{display:block;color:var(--ink);flex:none}
+.logo svg{height:56px;width:auto;display:block;aspect-ratio:1398/641}
+.nav{display:flex;gap:4px;margin-left:auto}
+.nav a{color:var(--ink);text-decoration:none;font-weight:400;font-size:15.5px;padding:10px 14px;border-radius:4px;position:relative}
+.nav a:hover{color:var(--miedz-c)}
+.nav a[aria-current]{font-weight:600}
+.nav a[aria-current]::after{content:"";position:absolute;left:14px;right:14px;bottom:4px;height:var(--kreska);background:var(--miedz);border-radius:2px}
+.hdr .tel{flex:none;min-height:44px;padding:0 18px;border:2px solid var(--miedz);color:var(--ink);font-size:15px}
+.hdr .tel:hover{background:var(--miedz)}
+.burger{display:none;margin-left:auto;width:48px;height:48px;border:0;background:none;padding:12px;cursor:pointer}
+.burger span{display:block;height:2px;background:var(--ink);margin:6px 0;border-radius:2px;transition:transform .25s,opacity .2s}
+/* hero */
+.hero{position:relative;min-height:calc(100svh - var(--hdr));max-height:1100px;display:flex;align-items:center;color:#fff;overflow:hidden;background:#141414}
+.hero picture,.hero img.tlo{position:absolute;inset:0;width:100%;height:100%}
+.hero img.tlo{object-fit:cover;object-position:50% 50%}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(17,17,17,.9) 0,rgba(17,17,17,.8) 32%,rgba(17,17,17,.35) 52%,rgba(17,17,17,0) 68%)}
+.hero .wrap{position:relative;z-index:2;padding:56px 0}
+.hero-txt{max-width:600px}
+.hero h1{color:#fff;font-size:clamp(36px,4.6vw,68px);line-height:1.08;margin-bottom:22px}
+.hero .lead{font-size:clamp(17px,1.35vw,20px);line-height:1.6;color:rgba(255,255,255,.9);max-width:520px;margin-bottom:34px}
+.hero .cta{display:flex;flex-wrap:wrap;gap:14px}
+.hero .gdzie{margin-top:30px;font-size:14.5px;color:rgba(255,255,255,.7)}
+/* sekcje */
+.sek{padding:clamp(64px,8vw,120px) 0}
+.szara{background:var(--szary)}
+.ciemna{background:var(--ink);color:rgba(255,255,255,.82)}
+.ciemna h2,.ciemna h3{color:#fff}
+.glowa{max-width:760px;margin-bottom:clamp(36px,4vw,56px)}
+.glowa p{font-size:18px}
+.kreska{display:block;width:44px;height:var(--kreska);background:var(--miedz);border-radius:2px;margin-bottom:22px}
+/* luk - motyw z plecow znaku */
+.luk{position:relative;isolation:isolate}
+.luk .okno{border-radius:999px 999px 0 0;overflow:hidden;background:#ddd;aspect-ratio:4/5}
+.luk .okno img{width:100%;height:100%;object-fit:cover}
+.luk::after{content:"";position:absolute;inset:-12px 12px 12px -12px;border:var(--kreska) solid var(--miedz);border-bottom:0;border-radius:999px 999px 0 0;z-index:-1}
+/* idea */
+.idea{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(40px,6vw,96px);align-items:center}
+.idea .duzy{font-size:clamp(24px,2.4vw,34px);line-height:1.35;color:var(--ink);font-weight:400;margin-bottom:28px}
+.idea .duzy b{font-weight:600}
+.znak-duzy{width:min(300px,70%);margin-inline:auto;color:var(--miedz);aspect-ratio:443/641}
+/* drogi */
+.drogi{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(28px,3.5vw,56px)}
+.droga .luk{margin:12px 0 30px 12px}
+.droga p{margin-bottom:14px}
+.droga a.dalej{font-weight:600;text-decoration:none;color:var(--ink);border-bottom:var(--kreska) solid var(--miedz);padding-bottom:2px}
+.droga a.dalej:hover{color:var(--miedz-c)}
+/* tematy */
+.tematy{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(36px,5vw,80px);align-items:start}
+.lista-t{display:grid;grid-template-columns:1fr 1fr;gap:6px 32px}
+.grupa{margin-bottom:30px}
+.grupa h3{font-size:16px;color:var(--miedz-c);margin-bottom:12px}
+.grupa ul{list-style:none;margin:0;padding:0}
+.grupa li{padding:11px 0;border-top:1px solid var(--linia);color:var(--ink);font-size:16px;line-height:1.4}
+.szara .grupa li{border-color:#D9DCE1}
+.foto-r{margin:0;position:sticky;top:calc(var(--hdr) + 30px)}
+.foto-r img{border-radius:4px;width:100%}
+.foto-r figcaption{font-size:14px;color:#6A6D73;margin-top:10px}
+/* online */
+.online{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,5vw,80px);align-items:start}
+.fakty{display:grid;grid-template-columns:1fr 1fr;gap:26px 32px;margin:34px 0 36px}
+.fakty h3{font-size:17px;margin-bottom:6px}
+.fakty p{font-size:15.5px;margin:0}
+.fakty div{border-top:var(--kreska) solid var(--miedz);padding-top:14px}
+/* galeria */
+.tasma{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:14px 0 26px 14px;margin:0;list-style:none;scrollbar-width:thin;scrollbar-color:var(--miedz) transparent;cursor:grab;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
+.tasma.ciag{cursor:grabbing;scroll-snap-type:none}
+.tasma li{flex:0 0 clamp(230px,24vw,330px);scroll-snap-align:start}
+.tasma .luk img{pointer-events:none;-webkit-user-drag:none;user-select:none}
+.tasma-nav{display:flex;gap:10px;justify-content:flex-end;margin-top:-6px}
+.strz{width:52px;height:52px;border-radius:50%;border:2px solid var(--ink);background:#fff;cursor:pointer;display:grid;place-items:center}
+.strz:hover{background:var(--miedz);border-color:var(--miedz)}
+.strz svg{width:20px;height:20px}
+/* mentoring */
+.mentor{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(40px,6vw,96px);align-items:center}
+.mentor .luk{margin:12px 0 0 12px}
+.mentor .okno{aspect-ratio:1414/1331;background:#1A1A1A}
+.cytat{font-size:clamp(19px,1.8vw,24px);line-height:1.5;color:#fff;margin:30px 0 14px;padding-left:24px;border-left:var(--kreska) solid var(--miedz)}
+.podpis{color:var(--miedz);font-weight:600}
+.ciemna .btn-o{margin-top:18px}
+/* staze */
+.staz{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(40px,6vw,96px);align-items:center}
+.staz img{border-radius:4px;max-width:560px;width:100%}
+/* trzy */
+.trzy{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(28px,3.5vw,56px)}
+.trzy article{border-top:var(--kreska) solid var(--miedz);padding-top:24px}
+.trzy .ebook{display:flex;gap:18px;align-items:flex-start}
+.trzy .ebook img{width:110px;flex:none;border-radius:4px}
+/* opinie */
+.opinie li{flex:0 0 clamp(280px,31vw,420px);background:#fff;border:1px solid var(--linia);border-radius:4px;padding:30px 28px;display:flex;flex-direction:column}
+.opinie blockquote{margin:0 0 20px;font-size:16px;line-height:1.65;color:var(--ink);flex:1}
+.opinie cite{font-style:normal;font-weight:600;color:var(--miedz-c);font-size:15px}
+.opinie li::before{content:"";display:block;width:34px;height:14px;margin-bottom:18px;background:radial-gradient(circle at 7px 7px,var(--miedz) 6px,transparent 6.5px),radial-gradient(circle at 25px 7px,var(--miedz) 6px,transparent 6.5px)}
+/* loga */
+.loga{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;list-style:none;margin:0;padding:0}
+.loga li{width:118px;height:118px;background:#fff;border-radius:4px;display:grid;place-items:center;padding:12px}
+.loga img{max-height:92px;width:auto;object-fit:contain}
+/* kontakt */
+.kontakt{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(40px,6vw,96px);align-items:start}
+.dane{list-style:none;margin:28px 0 0;padding:0}
+.dane li{padding:16px 0;border-top:1px solid var(--linia);display:grid;grid-template-columns:110px 1fr;gap:12px;font-size:16px}
+.dane span{color:#6A6D73}
+.dane a{color:var(--ink);font-weight:600;text-decoration:none}
+.dane a:hover{color:var(--miedz-c)}
+form{background:var(--szary);padding:clamp(24px,3vw,44px);border-radius:4px}
+label{display:block;font-weight:600;font-size:15px;color:var(--ink);margin-bottom:8px}
+input[type=email],input[type=text],textarea{width:100%;font:400 16px/1.5 Poppins,sans-serif;padding:13px 14px;border:1px solid #C9CCD2;border-radius:4px;background:#fff;color:var(--ink);margin-bottom:18px}
+input:focus,textarea:focus{outline:var(--kreska) solid var(--miedz);outline-offset:0;border-color:var(--miedz)}
+textarea{min-height:140px;resize:vertical}
+.zgoda{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:14px;color:var(--tekst);margin-bottom:22px}
+.zgoda input{margin-top:4px;width:18px;height:18px;accent-color:var(--miedz-c);flex:none}
+.info-f{font-size:14px;margin:14px 0 0;color:var(--miedz-c);min-height:1.4em}
+/* stopka */
+.stopka{background:var(--ink);color:rgba(255,255,255,.72);padding:64px 0 30px;font-size:15px}
+.stopka .gora{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:36px;padding-bottom:40px;border-bottom:1px solid rgba(255,255,255,.12)}
+.stopka .logo{color:#fff}
+.stopka .logo svg{height:52px}
+.stopka h3{color:#fff;font-size:15px;margin-bottom:14px}
+.stopka ul{list-style:none;margin:0;padding:0}
+.stopka li{margin:0 0 8px}
+.stopka a{color:rgba(255,255,255,.82);text-decoration:none}
+.stopka a:hover{color:var(--miedz)}
+.stopka .dol{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;align-items:center;padding-top:26px;font-size:14px}
+.stopka .dol nav{display:flex;flex-wrap:wrap;gap:8px 22px}
+.wylinka-badge{display:inline-flex;align-items:center;gap:.4em;color:inherit;text-decoration:none;font-size:.875em;line-height:1;opacity:.85}
+.wylinka-badge:hover,.wylinka-badge:focus-visible{opacity:1}
+.wylinka-badge:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:2px}
+.wylinka-badge svg{width:18px;height:18px;flex:none;overflow:visible}
+.wylinka-badge b{font-weight:600}
+.wylinka-badge .wy-old{opacity:.45;transform-origin:40px 30px;transition:transform .32s cubic-bezier(.3,.7,.4,1),opacity .32s ease-out}
+.wylinka-badge .wy-pod{opacity:0;transition:opacity .2s ease-out .08s}
+.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:translate(9px,7px) rotate(9deg);opacity:0}
+.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:1}
+@media (prefers-reduced-motion:reduce){.wylinka-badge .wy-old,.wylinka-badge .wy-pod{transition:none}.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:none;opacity:.45}.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:0}}
+/* responsywnosc */
+@media (max-width:1100px){
+ .nav a{padding:10px 9px;font-size:15px}
+ .hdr .tel{display:none}
+}
+@media (max-width:900px){
+ :root{--hdr:64px}
+ .logo svg{height:44px}
+ .burger{display:block}
+ .nav{position:fixed;inset:var(--hdr) 0 auto 0;background:#fff;flex-direction:column;gap:0;padding:8px 20px 24px;border-bottom:1px solid var(--linia);box-shadow:0 18px 30px rgba(0,0,0,.08);transform:translateY(-8px);opacity:0;visibility:hidden;transition:opacity .2s,transform .2s,visibility .2s}
+ .nav a{font-size:18px;padding:14px 0;border-bottom:1px solid var(--linia);border-radius:0}
+ .nav a[aria-current]::after{left:0;right:auto;width:36px;bottom:8px}
+ .nav .tel-m{display:flex;margin-top:18px;border:0;padding:0 20px}
+ .menu-otw .nav{opacity:1;visibility:visible;transform:none}
+ .menu-otw .burger span:nth-child(1){transform:translateY(8px) rotate(45deg)}
+ .menu-otw .burger span:nth-child(2){opacity:0}
+ .menu-otw .burger span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+ .idea,.tematy,.online,.mentor,.staz,.kontakt{grid-template-columns:1fr}
+ .drogi,.trzy{grid-template-columns:1fr}
+ .droga{max-width:520px}
+ .foto-r{position:static}
+ .stopka .gora{grid-template-columns:1fr 1fr}
+ .stopka .gora>div:first-child{grid-column:1/-1}
+ .znak-duzy{display:none}
+ .mentor .luk{max-width:440px}
+}
+@media (min-width:901px){.nav .tel-m{display:none}}
+@media (min-width:1600px){.hero::before{background:linear-gradient(90deg,rgba(17,17,17,.9) 0,rgba(17,17,17,.82) 40%,rgba(17,17,17,.35) 56%,rgba(17,17,17,0) 68%)}}
+@media (max-width:767px){
+ .hero{align-items:flex-end;max-height:none}
+ .hero img.tlo{object-position:50% 34%}
+ .hero::before{background:linear-gradient(180deg,rgba(17,17,17,0) 0,rgba(17,17,17,0) 20%,rgba(17,17,17,.7) 48%,rgba(17,17,17,.93) 100%)}
+ .hero .wrap{padding:40px 0 28px}
+ .hero h1{font-size:clamp(31px,8.6vw,40px);margin-bottom:14px}
+ .hero .lead{font-size:16px;margin-bottom:22px}
+ .hero .cta{gap:10px}
+ .hero .btn{min-height:50px;padding:0 18px;font-size:15.5px;flex:1 1 auto}
+ .hero .gdzie{margin-top:16px;font-size:13.5px}
+ .lista-t{grid-template-columns:1fr}
+ .fakty{grid-template-columns:1fr}
+ .dane li{grid-template-columns:84px 1fr}
+ .wrap{width:min(1320px,100% - 32px)}
+ .stopka .gora{gap:28px 20px}
+ .loga{gap:10px}
+ .loga li{width:calc((100% - 30px)/4);height:auto;aspect-ratio:1;padding:8px}
+ .loga img{max-height:100%}
+}
+@media (max-width:767px) and (max-height:700px){
+ .hero h1{font-size:29px;margin-bottom:10px}
+ .hero .lead{font-size:15px;line-height:1.5;margin-bottom:16px}
+ .hero .wrap{padding:24px 0 18px}
+ .hero .gdzie{display:none}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="logo" viewBox="0 0 1398 641"><path fill="#D29B62" d="M92.0 524.1L92.0 407.3L84.6 401.6C64.7 386.3 50.8 365.8 43.7 340.9L41.2 332.5L34.0 331.8C8.1 329.5 -7.3 302.5 4.2 279.5C7.0 274.0 14.6 266.3 20.1 263.5C25.5 260.7 34.6 259.0 44.2 259.0L50.9 259.0L55.5 251.2C60.8 242.3 71.2 230.1 78.7 223.8L84.0 219.5L84.0 203.3L84.0 187.2L79.8 185.1C60.4 175.7 46.6 150.9 48.5 129.0C49.2 120.6 52.4 110.4 56.6 103.3C62.9 92.5 75.3 82.2 87.2 77.9C92.6 75.9 92.9 75.6 92.2 73.1C90.9 68.2 91.6 50.8 93.4 44.6C106.6 -0.3 161.9 -13.8 193.4 20.2C206.2 34.0 210.2 47.6 208.7 72.3C208.5 74.9 209.0 75.2 215.0 77.3C234.1 83.8 248.3 99.5 253.6 120.0C255.5 127.6 255.0 140.2 252.4 149.0C248.2 163.3 237.0 177.5 224.9 184.0L219.0 187.1L219.0 202.3L219.0 217.5L226.8 224.1C235.6 231.5 245.0 242.8 250.9 252.9L255.0 259.8L266.8 260.1C277.7 260.5 279.0 260.7 285.2 263.8C299.6 270.9 308.1 287.3 305.2 302.2L304.3 306.8L316.4 314.3C357.6 339.8 389.4 371.2 410.4 407.0L416.5 417.5L416.8 413.0C417.0 410.5 417.0 386.7 416.7 360.0C416.2 307.2 416.0 303.8 409.9 281.2C390.5 208.0 340.4 157.0 284.2 153.3L275.0 152.7L275.0 143.3L275.0 133.9L281.2 134.5C308.3 137.3 331.5 146.3 355.8 163.7C391.2 189.0 417.3 228.4 428.5 273.0C434.7 297.8 434.4 287.3 434.7 472.2L435.1 641.0L350.0 641.0L264.9 641.0L265.2 631.8L265.5 622.5L284.2 622.2L303.0 622.0L303.0 616.2C302.9 593.6 294.1 577.7 277.3 569.7C270.9 566.7 269.9 566.5 259.0 566.5C247.9 566.5 247.2 566.6 240.5 569.9C231.5 574.3 224.3 581.5 219.9 590.5L216.5 597.4L216.2 619.2L215.9 641.0L193.9 641.0L172.0 641.0L172.0 631.5L172.0 622.0L184.5 622.0L197.0 622.0L197.0 554.0L197.0 486.0L180.0 486.0L163.0 486.0L163.0 526.0L163.0 566.0L154.5 566.0C139.9 566.0 127.7 572.0 119.3 583.3C113.4 591.4 111.0 599.6 111.0 612.1L111.0 622.0L123.0 622.0L135.0 622.0L135.0 631.5L135.0 641.0L113.5 641.0L92.0 641.0L92.0 524.1ZM416.2 552.2C416.6 475.8 416.4 471.3 411.0 453.1C399.3 413.9 371.6 376.7 331.4 346.4C319.2 337.2 297.2 323.0 295.2 323.0C294.5 323.0 292.1 324.4 289.8 326.0C284.7 329.7 277.3 332.0 270.6 332.0L265.5 332.0L263.2 340.8C260.1 353.1 250.6 371.5 242.0 382.2C231.9 394.7 219.3 404.8 205.0 412.1C201.4 413.9 196.1 417.5 193.1 420.1C187.2 425.3 177.7 430.7 169.0 433.6C161.3 436.2 144.6 436.2 137.0 433.6C128.7 430.8 121.0 426.7 115.5 422.1L110.5 418.0L110.2 490.6C110.1 530.6 110.2 563.5 110.4 563.8C110.7 564.0 112.8 562.6 115.2 560.6C120.7 555.9 131.4 550.5 138.5 548.9L144.0 547.7L144.0 507.3L144.0 467.0L179.5 467.0L215.0 467.0L215.0 515.5C215.0 542.2 215.3 564.0 215.6 564.0C215.9 564.0 218.0 562.4 220.3 560.4C225.7 555.9 236.5 550.5 243.5 548.9L249.0 547.7L249.0 507.3L249.0 467.0L258.5 467.0L268.0 467.0L268.0 507.2L268.0 547.5L274.3 549.3C282.2 551.6 291.3 556.2 296.7 560.6C299.0 562.5 301.1 564.0 301.4 564.0C301.7 564.0 302.0 561.1 302.0 557.6C302.0 537.9 310.6 512.2 323.4 494.0C327.8 487.7 343.0 471.6 346.0 470.0C347.1 469.4 348.8 471.0 352.9 476.2L358.2 483.2L351.3 489.8C334.9 505.5 324.1 526.4 321.1 548.4C320.5 552.7 320.0 570.9 320.0 589.1L320.0 622.0L367.9 622.0L415.8 622.0L416.2 552.2ZM165.1 415.4C186.0 409.3 198.7 386.0 192.4 365.4C191.4 362.2 190.6 358.6 190.5 357.5C190.4 356.4 189.3 353.3 188.1 350.7C187.0 348.0 186.0 345.6 186.0 345.4C186.0 345.2 188.8 345.0 192.3 345.0C209.9 345.0 223.4 338.7 231.3 326.7C236.6 318.6 238.3 312.3 237.8 302.1C237.0 284.7 227.6 272.0 210.8 265.4C203.5 262.6 195.3 262.3 186.5 264.6C174.0 267.8 166.4 274.5 158.2 289.3C155.3 294.7 152.7 299.0 152.5 299.0C152.3 299.0 150.0 294.8 147.3 289.8C141.5 278.6 134.0 270.6 125.6 266.5C117.8 262.7 104.2 261.8 95.5 264.5C79.0 269.7 67.8 285.0 67.7 302.5C67.6 317.2 73.6 329.1 84.8 336.7C93.2 342.4 96.3 343.2 111.2 343.7L123.8 344.2L118.7 354.6C114.3 363.8 113.6 366.0 113.2 372.8C111.6 401.9 137.7 423.4 165.1 415.4ZM222.6 375.9C229.7 368.3 233.5 363.0 238.4 353.4C241.3 347.6 245.0 338.8 245.0 337.5C245.0 337.3 242.0 340.3 238.3 344.1C233.2 349.4 229.5 352.1 223.0 355.4C218.3 357.7 213.5 359.9 212.3 360.2C210.2 360.8 210.1 361.2 210.8 365.7C211.2 368.3 211.5 373.9 211.5 378.1L211.5 385.8L214.0 384.0C215.4 383.0 219.2 379.3 222.6 375.9ZM92.0 371.6L92.0 360.3L87.5 359.0C81.7 357.4 72.6 352.0 67.8 347.2C65.7 345.2 64.0 344.1 64.0 344.8C64.0 346.7 69.8 357.8 74.2 364.3C78.5 370.6 89.7 383.0 91.1 383.0C91.6 383.0 92.0 377.9 92.0 371.6ZM276.5 312.1C278.7 311.1 282.1 308.6 284.0 306.6C287.3 303.1 287.5 302.5 287.4 296.5C287.3 291.3 286.8 289.3 284.7 286.1C280.3 279.5 276.1 278.0 262.0 278.0C255.4 278.0 250.0 278.4 250.0 278.8C250.0 279.3 250.9 282.3 252.0 285.5C253.5 290.0 254.0 293.9 254.0 302.7L254.0 314.0L263.2 314.0C270.1 314.0 273.5 313.5 276.5 312.1ZM49.2 301.8C49.6 294.1 50.4 288.5 51.9 284.3C53.0 280.9 54.0 277.8 54.0 277.4C54.0 277.0 48.9 277.0 42.8 277.2C30.3 277.7 27.6 278.6 22.0 284.5C18.7 287.9 18.5 288.5 18.6 294.3C18.8 307.4 25.2 313.0 40.1 313.0L48.7 313.0L49.2 301.8ZM157.3 260.0C170.0 249.6 182.7 245.6 200.5 246.2C210.1 246.6 212.6 247.1 219.5 249.9C223.9 251.7 228.2 253.8 229.1 254.6C232.6 257.8 231.8 255.6 227.3 249.9C214.8 233.9 193.5 220.8 172.5 216.3C168.2 215.3 160.6 214.7 152.5 214.8C131.1 214.8 114.8 220.2 96.6 233.2C89.0 238.6 75.3 251.7 76.3 252.6C76.5 252.8 80.0 251.6 84.1 249.8C90.4 247.2 93.1 246.6 102.5 246.2C110.7 245.9 115.2 246.2 120.0 247.4C129.0 249.6 139.5 255.0 145.5 260.4C148.2 262.9 150.6 264.9 150.8 265.0C151.0 265.0 153.9 262.7 157.3 260.0ZM113.2 203.9C127.6 198.6 139.6 196.7 156.5 197.3C172.2 197.8 181.6 199.6 194.0 204.5L200.0 206.8L200.2 190.8L200.5 174.7L207.1 172.5C218.8 168.6 227.3 161.1 232.8 150.0C235.2 145.0 235.5 143.4 235.5 133.5C235.5 123.0 235.3 122.1 232.2 115.7C224.2 99.5 210.3 92.0 188.3 92.0C183.7 92.0 180.0 91.8 180.0 91.5C180.0 91.2 182.1 86.8 184.8 81.7L189.5 72.5L189.5 61.0C189.5 50.0 189.3 49.1 186.3 42.9C173.9 17.8 142.6 11.5 122.5 30.1C112.9 39.0 108.5 50.0 109.2 63.1C109.6 70.0 110.3 72.2 114.8 81.5L119.9 92.0L110.6 92.0C105.1 92.0 99.2 92.6 95.9 93.6C84.7 96.9 75.1 105.3 69.7 116.8C66.8 122.8 66.5 124.4 66.6 132.5C66.7 143.4 69.0 150.1 75.7 159.1C81.1 166.3 85.9 169.6 94.9 172.7L101.5 174.9L101.8 191.5C102.0 206.9 102.2 208.1 103.8 207.5C104.7 207.1 109.0 205.5 113.2 203.9ZM413.5 180.3C397.4 171.8 397.8 149.4 414.2 142.5C431.0 135.6 448.6 153.3 441.1 169.5C438.9 174.2 433.7 179.4 429.7 180.9C425.6 182.5 417.0 182.2 413.5 180.3ZM432.3 176.3C441.5 170.4 442.5 156.4 434.4 148.8C425.6 140.7 412.1 143.3 406.4 154.2C405.6 155.7 405.0 159.0 405.0 161.5C405.0 176.1 420.0 184.2 432.3 176.3ZM415.0 161.5L415.0 150.0L421.5 150.0C426.7 150.0 428.4 150.4 430.0 152.0C432.8 154.8 432.5 158.6 429.4 161.7C426.6 164.5 426.5 164.2 430.8 170.8C432.1 172.8 432.1 173.0 430.4 173.0C429.2 173.0 427.4 171.2 425.7 168.5C423.6 165.2 422.2 164.0 420.4 164.0C418.2 164.0 418.0 164.4 418.0 168.5C418.0 171.8 417.6 173.0 416.5 173.0C415.3 173.0 415.0 171.1 415.0 161.5ZM427.0 159.5C427.7 158.7 428.0 157.0 427.6 155.5C426.9 152.9 423.9 151.6 419.9 152.2C417.9 152.4 417.5 153.2 417.2 156.8L416.9 161.0L421.3 161.0C424.0 161.0 426.2 160.4 427.0 159.5Z"/><path fill="currentColor" d="M844.0 516.5L844.0 429.0L851.5 429.0L859.0 429.0L859.0 441.6L859.0 454.2L863.1 448.2C867.9 440.8 872.4 437.2 881.9 432.6C902.8 422.6 928.6 426.5 945.7 442.3C963.3 458.5 968.3 494.2 956.4 518.8C945.8 540.6 924.6 551.8 899.4 548.9C883.7 547.2 867.3 537.1 861.2 525.5L859.1 521.5L859.0 562.8L859.0 604.0L851.5 604.0L844.0 604.0L844.0 516.5ZM604.1 548.5C584.1 544.0 570.2 530.5 567.4 513.0L566.7 509.0L574.6 509.0L582.5 509.0L584.2 514.9C586.2 521.6 593.0 529.9 598.9 533.0C608.4 537.8 625.6 538.2 635.3 533.7C641.2 531.0 647.1 525.7 649.6 520.7C650.6 519.0 651.5 514.2 651.8 510.2C652.4 500.6 650.5 495.5 643.9 489.6C638.2 484.5 634.0 482.7 612.4 476.5C593.5 471.0 585.6 467.5 579.5 461.9C573.8 456.6 570.5 450.4 569.0 442.0C563.9 414.0 587.6 392.4 621.0 394.4C643.8 395.7 659.7 406.9 664.5 425.2C665.2 427.8 665.5 430.1 665.2 430.4C664.9 430.7 661.2 431.0 657.1 431.0L649.5 431.0L647.7 426.1C645.6 420.0 638.6 412.6 632.2 409.7C628.2 407.8 625.7 407.5 615.5 407.5C604.8 407.5 603.0 407.8 599.0 409.9C589.4 414.9 584.4 421.9 583.4 431.7C582.6 439.6 584.3 445.3 589.0 450.4C594.6 456.5 600.4 459.2 619.5 465.0C650.8 474.3 661.0 481.2 665.4 495.9C671.8 517.5 660.2 538.9 637.8 546.7C628.6 549.9 613.7 550.7 604.1 548.5ZM737.0 548.9C724.5 547.1 710.9 539.6 703.8 530.6C683.6 505.3 686.1 461.1 708.8 440.9C717.6 433.1 734.0 427.0 746.5 427.0C763.7 427.0 781.2 435.8 789.8 448.7L793.5 454.3L793.8 441.7L794.1 429.0L801.5 429.0L809.0 429.0L809.0 488.5L809.0 548.0L801.5 548.0L794.1 548.0L793.8 534.8L793.5 521.5L790.8 526.0C784.4 537.0 770.6 546.2 757.0 548.6C748.7 550.1 745.1 550.1 737.0 548.9ZM1083.0 549.0C1059.9 545.4 1041.4 527.6 1036.5 504.5C1030.9 477.7 1040.1 450.1 1058.7 437.7C1088.2 418.1 1128.9 427.1 1143.5 456.5C1147.7 465.1 1150.3 477.5 1149.8 487.2L1149.5 493.5L1099.7 493.8L1049.8 494.0L1050.5 499.2C1052.7 514.7 1060.5 526.2 1073.1 532.4C1085.8 538.5 1101.6 538.3 1114.7 531.8C1121.5 528.4 1128.2 520.6 1131.0 512.8C1131.9 510.1 1132.2 510.0 1139.6 510.0L1147.2 510.0L1146.6 512.8C1145.1 518.9 1139.5 528.2 1133.6 534.0C1127.2 540.4 1117.6 545.8 1109.0 547.8C1102.3 549.4 1089.2 550.0 1083.0 549.0ZM1340.6 547.4C1332.8 545.5 1323.4 540.7 1318.7 536.2C1314.5 532.1 1310.5 524.5 1309.4 518.8L1308.8 515.0L1316.3 515.0L1323.9 515.0L1325.2 519.2C1327.0 525.2 1334.2 532.2 1341.1 534.6C1349.1 537.4 1365.0 537.2 1370.5 534.3C1378.3 530.2 1383.0 522.9 1383.0 515.1C1383.0 512.0 1382.3 510.2 1379.8 507.5C1375.5 502.5 1371.5 500.7 1353.7 495.5C1333.2 489.6 1328.4 487.7 1322.5 483.2C1315.2 477.7 1311.9 470.8 1311.9 460.8C1311.8 451.9 1313.7 446.9 1319.5 440.3C1323.5 435.6 1334.6 429.7 1341.5 428.5C1348.2 427.3 1362.2 427.9 1368.5 429.5C1384.0 433.6 1394.9 445.5 1396.1 459.5L1396.5 463.5L1389.4 463.8L1382.2 464.1L1381.0 458.8C1379.1 451.2 1371.8 444.0 1363.4 441.7C1344.7 436.4 1327.0 445.0 1327.0 459.3C1327.0 464.8 1328.6 468.3 1332.7 472.1C1336.4 475.6 1339.6 477.1 1351.0 480.8C1356.2 482.4 1364.3 485.0 1369.0 486.5C1379.7 489.9 1384.0 492.1 1389.1 496.7C1395.4 502.4 1397.4 507.2 1397.5 516.0C1397.5 522.2 1397.0 524.5 1394.7 529.2C1388.3 542.2 1374.7 549.1 1355.5 548.9C1350.6 548.9 1343.8 548.2 1340.6 547.4ZM992.0 488.5L992.0 429.0L999.5 429.0L1007.0 429.0L1007.0 488.5L1007.0 548.0L999.5 548.0L992.0 548.0L992.0 488.5ZM1178.0 488.5L1178.0 429.0L1185.5 429.0L1193.0 429.0L1193.0 438.7L1193.0 448.3L1195.8 444.4C1204.3 432.7 1216.8 427.0 1234.0 427.0C1257.0 427.0 1273.3 439.0 1279.8 460.3C1281.1 464.5 1281.4 473.2 1281.7 506.8L1282.1 548.0L1274.6 548.0L1267.0 548.0L1267.0 511.7C1267.0 490.3 1266.6 473.0 1265.9 469.6C1263.6 456.8 1257.3 448.2 1246.7 443.4C1241.3 441.0 1239.2 440.6 1231.0 440.6C1218.0 440.5 1212.4 442.6 1204.4 450.5C1200.1 454.8 1197.6 458.2 1195.9 462.5C1193.5 468.4 1193.5 468.9 1193.2 508.2L1192.9 548.0L1185.4 548.0L1178.0 548.0L1178.0 488.5ZM922.3 533.2C940.0 525.0 949.4 506.9 947.7 484.5C946.0 462.8 936.1 449.0 918.0 443.0C912.6 441.2 909.7 440.9 901.4 441.2C892.4 441.5 890.7 441.9 884.4 444.9C868.6 452.7 859.0 469.2 859.0 488.7C859.0 511.1 869.5 527.5 888.5 534.7C893.7 536.7 896.0 537.0 905.1 536.7C914.4 536.4 916.4 536.0 922.3 533.2ZM768.5 531.6C777.8 527.0 784.0 520.9 788.5 511.7C798.8 490.6 794.6 465.4 778.4 451.2C753.8 429.5 713.7 441.7 706.6 473.0C703.6 486.3 705.0 502.0 710.1 512.8C713.1 518.9 721.0 527.1 727.1 530.4C735.2 534.9 740.4 536.0 751.2 535.6C760.1 535.3 761.7 535.0 768.5 531.6ZM1134.0 477.8C1134.0 472.4 1131.7 463.7 1129.4 460.2C1119.9 445.7 1102.9 438.1 1085.9 440.7C1066.7 443.7 1053.5 457.3 1050.5 477.2L1049.8 482.0L1091.9 482.0L1134.0 482.0L1134.0 477.8ZM991.8 403.1C988.9 400.5 988.5 399.5 988.5 395.2C988.5 391.3 989.0 389.6 990.9 387.7C995.6 382.6 1006.2 383.7 1008.9 389.6C1010.3 392.8 1010.3 399.1 1008.7 401.0C1004.2 406.8 996.9 407.6 991.8 403.1ZM920.5 363.0C903.4 359.6 888.7 348.3 881.0 332.7C875.5 321.5 873.7 312.3 874.3 298.5C875.6 270.7 888.7 251.6 912.1 243.3C921.8 239.9 939.0 239.0 949.2 241.4C964.9 245.1 979.6 255.9 986.3 268.8C991.3 278.3 993.2 286.6 993.4 299.0L993.5 309.5L949.2 309.8L905.0 310.0L905.0 313.4C905.0 318.3 910.5 328.4 915.1 332.1C920.7 336.5 925.2 337.9 934.0 337.9C943.5 338.0 948.1 335.9 954.1 329.1L958.6 323.9L974.9 324.2L991.1 324.5L987.1 332.6C979.4 348.0 965.2 359.0 948.5 362.5C941.1 364.1 927.1 364.3 920.5 363.0ZM633.0 362.3C598.4 359.7 569.9 334.2 564.0 300.4C562.1 289.9 563.2 269.4 566.0 260.5C576.5 227.2 603.6 207.8 639.5 207.8C666.0 207.8 687.8 218.2 701.5 237.5C705.2 242.7 711.0 253.7 711.0 255.5C711.0 255.8 703.2 256.0 693.8 256.0L676.5 256.0L673.7 251.5C665.4 238.4 647.9 231.8 630.6 235.3C620.0 237.5 616.5 239.4 608.4 247.4C596.9 258.9 593.2 269.6 594.3 288.3C595.4 307.3 601.8 320.0 614.2 328.0C622.4 333.3 630.6 335.3 642.2 334.8C650.1 334.5 652.5 333.9 658.0 331.3C665.3 327.8 670.5 323.3 674.4 317.1L677.0 313.0L694.0 313.0C706.7 313.0 711.0 313.3 711.0 314.2C711.0 314.9 709.1 319.3 706.8 324.0C701.0 335.6 689.0 347.8 677.5 353.8C664.8 360.2 648.1 363.5 633.0 362.3ZM737.0 281.5L737.0 201.0L752.5 201.0L768.0 201.0L768.0 228.1L768.0 255.3L772.4 251.2C784.6 239.9 804.9 236.4 823.0 242.5C830.4 245.0 832.3 246.2 837.6 251.4C844.2 258.1 849.0 266.8 850.9 275.8C851.6 279.2 852.0 295.9 852.0 321.5L852.0 362.0L837.0 362.0L822.0 362.0L822.0 325.2C822.0 283.1 821.7 280.9 814.9 273.5C809.7 267.8 803.6 265.5 794.4 265.5C781.9 265.6 772.6 272.0 769.4 282.8C768.3 286.3 768.0 295.9 768.0 324.7L768.0 362.0L752.5 362.0L737.0 362.0L737.0 281.5ZM1020.0 313.5L1020.0 266.0L1013.0 266.0L1006.0 266.0L1006.0 253.5L1006.0 241.1L1012.8 240.8L1019.5 240.5L1020.1 230.5C1021.0 216.3 1024.4 208.6 1032.7 201.6C1039.0 196.3 1054.5 192.0 1067.2 192.0L1070.0 192.0L1070.0 204.9L1070.0 217.8L1064.5 218.2C1054.9 219.0 1051.0 223.6 1050.7 234.3L1050.5 240.5L1061.2 240.8L1072.0 241.1L1072.0 253.5L1072.0 266.0L1061.0 266.0L1050.0 266.0L1050.0 313.5L1050.0 361.0L1035.0 361.0L1020.0 361.0L1020.0 313.5ZM962.0 286.0C962.0 278.6 955.9 270.5 947.2 266.4C942.5 264.2 940.1 263.7 934.0 263.7C929.9 263.7 925.1 264.3 923.5 264.9C915.1 268.3 908.1 276.3 906.2 284.8L905.2 289.0L933.6 289.0L962.0 289.0L962.0 286.0Z"/></symbol>
+ <symbol id="znak" viewBox="0 0 443 641"><path fill="currentColor" d="M92.0 524.1L92.0 407.3L84.6 401.6C64.7 386.3 50.8 365.8 43.7 340.9L41.2 332.5L34.0 331.8C8.1 329.5 -7.3 302.5 4.2 279.5C7.0 274.0 14.6 266.3 20.1 263.5C25.5 260.7 34.6 259.0 44.2 259.0L50.9 259.0L55.5 251.2C60.8 242.3 71.2 230.1 78.7 223.8L84.0 219.5L84.0 203.3L84.0 187.2L79.8 185.1C60.4 175.7 46.6 150.9 48.5 129.0C49.2 120.6 52.4 110.4 56.6 103.3C62.9 92.5 75.3 82.2 87.2 77.9C92.6 75.9 92.9 75.6 92.2 73.1C90.9 68.2 91.6 50.8 93.4 44.6C106.6 -0.3 161.9 -13.8 193.4 20.2C206.2 34.0 210.2 47.6 208.7 72.3C208.5 74.9 209.0 75.2 215.0 77.3C234.1 83.8 248.3 99.5 253.6 120.0C255.5 127.6 255.0 140.2 252.4 149.0C248.2 163.3 237.0 177.5 224.9 184.0L219.0 187.1L219.0 202.3L219.0 217.5L226.8 224.1C235.6 231.5 245.0 242.8 250.9 252.9L255.0 259.8L266.8 260.1C277.7 260.5 279.0 260.7 285.2 263.8C299.6 270.9 308.1 287.3 305.2 302.2L304.3 306.8L316.4 314.3C357.6 339.8 389.4 371.2 410.4 407.0L416.5 417.5L416.8 413.0C417.0 410.5 417.0 386.7 416.7 360.0C416.2 307.2 416.0 303.8 409.9 281.2C390.5 208.0 340.4 157.0 284.2 153.3L275.0 152.7L275.0 143.3L275.0 133.9L281.2 134.5C308.3 137.3 331.5 146.3 355.8 163.7C391.2 189.0 417.3 228.4 428.5 273.0C434.7 297.8 434.4 287.3 434.7 472.2L435.1 641.0L350.0 641.0L264.9 641.0L265.2 631.8L265.5 622.5L284.2 622.2L303.0 622.0L303.0 616.2C302.9 593.6 294.1 577.7 277.3 569.7C270.9 566.7 269.9 566.5 259.0 566.5C247.9 566.5 247.2 566.6 240.5 569.9C231.5 574.3 224.3 581.5 219.9 590.5L216.5 597.4L216.2 619.2L215.9 641.0L193.9 641.0L172.0 641.0L172.0 631.5L172.0 622.0L184.5 622.0L197.0 622.0L197.0 554.0L197.0 486.0L180.0 486.0L163.0 486.0L163.0 526.0L163.0 566.0L154.5 566.0C139.9 566.0 127.7 572.0 119.3 583.3C113.4 591.4 111.0 599.6 111.0 612.1L111.0 622.0L123.0 622.0L135.0 622.0L135.0 631.5L135.0 641.0L113.5 641.0L92.0 641.0L92.0 524.1ZM416.2 552.2C416.6 475.8 416.4 471.3 411.0 453.1C399.3 413.9 371.6 376.7 331.4 346.4C319.2 337.2 297.2 323.0 295.2 323.0C294.5 323.0 292.1 324.4 289.8 326.0C284.7 329.7 277.3 332.0 270.6 332.0L265.5 332.0L263.2 340.8C260.1 353.1 250.6 371.5 242.0 382.2C231.9 394.7 219.3 404.8 205.0 412.1C201.4 413.9 196.1 417.5 193.1 420.1C187.2 425.3 177.7 430.7 169.0 433.6C161.3 436.2 144.6 436.2 137.0 433.6C128.7 430.8 121.0 426.7 115.5 422.1L110.5 418.0L110.2 490.6C110.1 530.6 110.2 563.5 110.4 563.8C110.7 564.0 112.8 562.6 115.2 560.6C120.7 555.9 131.4 550.5 138.5 548.9L144.0 547.7L144.0 507.3L144.0 467.0L179.5 467.0L215.0 467.0L215.0 515.5C215.0 542.2 215.3 564.0 215.6 564.0C215.9 564.0 218.0 562.4 220.3 560.4C225.7 555.9 236.5 550.5 243.5 548.9L249.0 547.7L249.0 507.3L249.0 467.0L258.5 467.0L268.0 467.0L268.0 507.2L268.0 547.5L274.3 549.3C282.2 551.6 291.3 556.2 296.7 560.6C299.0 562.5 301.1 564.0 301.4 564.0C301.7 564.0 302.0 561.1 302.0 557.6C302.0 537.9 310.6 512.2 323.4 494.0C327.8 487.7 343.0 471.6 346.0 470.0C347.1 469.4 348.8 471.0 352.9 476.2L358.2 483.2L351.3 489.8C334.9 505.5 324.1 526.4 321.1 548.4C320.5 552.7 320.0 570.9 320.0 589.1L320.0 622.0L367.9 622.0L415.8 622.0L416.2 552.2ZM165.1 415.4C186.0 409.3 198.7 386.0 192.4 365.4C191.4 362.2 190.6 358.6 190.5 357.5C190.4 356.4 189.3 353.3 188.1 350.7C187.0 348.0 186.0 345.6 186.0 345.4C186.0 345.2 188.8 345.0 192.3 345.0C209.9 345.0 223.4 338.7 231.3 326.7C236.6 318.6 238.3 312.3 237.8 302.1C237.0 284.7 227.6 272.0 210.8 265.4C203.5 262.6 195.3 262.3 186.5 264.6C174.0 267.8 166.4 274.5 158.2 289.3C155.3 294.7 152.7 299.0 152.5 299.0C152.3 299.0 150.0 294.8 147.3 289.8C141.5 278.6 134.0 270.6 125.6 266.5C117.8 262.7 104.2 261.8 95.5 264.5C79.0 269.7 67.8 285.0 67.7 302.5C67.6 317.2 73.6 329.1 84.8 336.7C93.2 342.4 96.3 343.2 111.2 343.7L123.8 344.2L118.7 354.6C114.3 363.8 113.6 366.0 113.2 372.8C111.6 401.9 137.7 423.4 165.1 415.4ZM222.6 375.9C229.7 368.3 233.5 363.0 238.4 353.4C241.3 347.6 245.0 338.8 245.0 337.5C245.0 337.3 242.0 340.3 238.3 344.1C233.2 349.4 229.5 352.1 223.0 355.4C218.3 357.7 213.5 359.9 212.3 360.2C210.2 360.8 210.1 361.2 210.8 365.7C211.2 368.3 211.5 373.9 211.5 378.1L211.5 385.8L214.0 384.0C215.4 383.0 219.2 379.3 222.6 375.9ZM92.0 371.6L92.0 360.3L87.5 359.0C81.7 357.4 72.6 352.0 67.8 347.2C65.7 345.2 64.0 344.1 64.0 344.8C64.0 346.7 69.8 357.8 74.2 364.3C78.5 370.6 89.7 383.0 91.1 383.0C91.6 383.0 92.0 377.9 92.0 371.6ZM276.5 312.1C278.7 311.1 282.1 308.6 284.0 306.6C287.3 303.1 287.5 302.5 287.4 296.5C287.3 291.3 286.8 289.3 284.7 286.1C280.3 279.5 276.1 278.0 262.0 278.0C255.4 278.0 250.0 278.4 250.0 278.8C250.0 279.3 250.9 282.3 252.0 285.5C253.5 290.0 254.0 293.9 254.0 302.7L254.0 314.0L263.2 314.0C270.1 314.0 273.5 313.5 276.5 312.1ZM49.2 301.8C49.6 294.1 50.4 288.5 51.9 284.3C53.0 280.9 54.0 277.8 54.0 277.4C54.0 277.0 48.9 277.0 42.8 277.2C30.3 277.7 27.6 278.6 22.0 284.5C18.7 287.9 18.5 288.5 18.6 294.3C18.8 307.4 25.2 313.0 40.1 313.0L48.7 313.0L49.2 301.8ZM157.3 260.0C170.0 249.6 182.7 245.6 200.5 246.2C210.1 246.6 212.6 247.1 219.5 249.9C223.9 251.7 228.2 253.8 229.1 254.6C232.6 257.8 231.8 255.6 227.3 249.9C214.8 233.9 193.5 220.8 172.5 216.3C168.2 215.3 160.6 214.7 152.5 214.8C131.1 214.8 114.8 220.2 96.6 233.2C89.0 238.6 75.3 251.7 76.3 252.6C76.5 252.8 80.0 251.6 84.1 249.8C90.4 247.2 93.1 246.6 102.5 246.2C110.7 245.9 115.2 246.2 120.0 247.4C129.0 249.6 139.5 255.0 145.5 260.4C148.2 262.9 150.6 264.9 150.8 265.0C151.0 265.0 153.9 262.7 157.3 260.0ZM113.2 203.9C127.6 198.6 139.6 196.7 156.5 197.3C172.2 197.8 181.6 199.6 194.0 204.5L200.0 206.8L200.2 190.8L200.5 174.7L207.1 172.5C218.8 168.6 227.3 161.1 232.8 150.0C235.2 145.0 235.5 143.4 235.5 133.5C235.5 123.0 235.3 122.1 232.2 115.7C224.2 99.5 210.3 92.0 188.3 92.0C183.7 92.0 180.0 91.8 180.0 91.5C180.0 91.2 182.1 86.8 184.8 81.7L189.5 72.5L189.5 61.0C189.5 50.0 189.3 49.1 186.3 42.9C173.9 17.8 142.6 11.5 122.5 30.1C112.9 39.0 108.5 50.0 109.2 63.1C109.6 70.0 110.3 72.2 114.8 81.5L119.9 92.0L110.6 92.0C105.1 92.0 99.2 92.6 95.9 93.6C84.7 96.9 75.1 105.3 69.7 116.8C66.8 122.8 66.5 124.4 66.6 132.5C66.7 143.4 69.0 150.1 75.7 159.1C81.1 166.3 85.9 169.6 94.9 172.7L101.5 174.9L101.8 191.5C102.0 206.9 102.2 208.1 103.8 207.5C104.7 207.1 109.0 205.5 113.2 203.9ZM413.5 180.3C397.4 171.8 397.8 149.4 414.2 142.5C431.0 135.6 448.6 153.3 441.1 169.5C438.9 174.2 433.7 179.4 429.7 180.9C425.6 182.5 417.0 182.2 413.5 180.3ZM432.3 176.3C441.5 170.4 442.5 156.4 434.4 148.8C425.6 140.7 412.1 143.3 406.4 154.2C405.6 155.7 405.0 159.0 405.0 161.5C405.0 176.1 420.0 184.2 432.3 176.3ZM415.0 161.5L415.0 150.0L421.5 150.0C426.7 150.0 428.4 150.4 430.0 152.0C432.8 154.8 432.5 158.6 429.4 161.7C426.6 164.5 426.5 164.2 430.8 170.8C432.1 172.8 432.1 173.0 430.4 173.0C429.2 173.0 427.4 171.2 425.7 168.5C423.6 165.2 422.2 164.0 420.4 164.0C418.2 164.0 418.0 164.4 418.0 168.5C418.0 171.8 417.6 173.0 416.5 173.0C415.3 173.0 415.0 171.1 415.0 161.5ZM427.0 159.5C427.7 158.7 428.0 157.0 427.6 155.5C426.9 152.9 423.9 151.6 419.9 152.2C417.9 152.4 417.5 153.2 417.2 156.8L416.9 161.0L421.3 161.0C424.0 161.0 426.2 160.4 427.0 159.5Z"/></symbol>
+</svg>
+<header class="hdr" id="hdr">
+ <div class="wrap">
+  <a class="logo" href="./" aria-label="ChefSapiens - strona główna"><svg viewBox="0 0 1398 641" aria-hidden="true"><use href="#logo"/></svg></a>
+  <nav class="nav" id="nav" aria-label="Menu główne">
+   <a href="./" aria-current="page">Start</a>
+   <a href="#szkolenia">Szkolenia</a>
+   <a href="#online">Online</a>
+   <a href="#mentoring">Mentoring</a>
+   <a href="#staze">Staże</a>
+   <a href="#kontakt">Kontakt</a>
+   <a class="btn btn-m tel-m" href="tel:+48505377547">Zadzwoń: 505 377 547</a>
+  </nav>
+  <a class="btn tel" href="tel:+48505377547">505 377 547</a>
+  <button class="burger" id="burger" aria-label="Otwórz menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+ </div>
+</header>
+
+<main>
+<section class="hero">
+ <picture>
+  <source media="(max-width: 767px)" type="image/webp" srcset="img/hero-tel-720.webp 720w, img/hero-tel-1080.webp 1080w, img/hero-tel-1500.webp 1500w" sizes="160vw">
+  <img class="tlo" src="img/hero-1920.webp" srcset="img/hero-1280.webp 1280w, img/hero-1920.webp 1920w, img/hero-2560.webp 2560w, img/hero-3024.webp 3024w" sizes="100vw" width="1920" height="1080" fetchpriority="high" alt="Jagnięcina z musem i sosem na ciemnym talerzu, danie Rafała Grzegorzka">
+ </picture>
+ <div class="wrap">
+  <div class="hero-txt">
+   <h1>Szkolenia dla szefów kuchni i&nbsp;kucharzy</h1>
+   <p class="lead">Warsztaty kulinarne w Twoim lokalu, szkolenia online na żywo i mentoring. Program układam pod Twoją kuchnię i Twój zespół.</p>
+   <div class="cta">
+    <a class="btn btn-m" href="#szkolenia">Zobacz szkolenia</a>
+    <a class="btn btn-o" href="tel:+48505377547">Zadzwoń: 505 377 547</a>
+   </div>
+   <p class="gdzie">Rafał Grzegorzek, ChefSapiens, Szczawno-Zdrój</p>
+  </div>
+ </div>
+</section>
+
+<section class="sek">
+ <div class="wrap idea">
+  <div>
+   <span class="kreska"></span>
+   <p class="duzy"><b>Sapiens znaczy rozumny.</b> W kuchni najszybciej rozwija się ten, kto rozumie, co robi: technikę na talerzu, koszty w karcie menu i ludzi na zmianie.</p>
+   <p>ChefSapiens to miejsce stworzone dla szefów kuchni, kucharzy i entuzjastów kulinarnych. Szkolenia, mentoring, staże u szefów kuchni, e-booki i narzędzia do codziennej pracy, a dla właścicieli lokali także rekrutacja kadry kierowniczej.</p>
+   <p>Inwestycja w siebie to najlepsza decyzja, jaką możesz podjąć. Wybierz, od czego zaczynasz.</p>
+  </div>
+  <svg class="znak-duzy" viewBox="0 0 443 641" aria-hidden="true"><use href="#znak"/></svg>
+ </div>
+</section>
+
+<section class="sek szara" id="szkolenia">
+ <div class="wrap">
+  <div class="glowa">
+   <h2>Trzy drogi rozwoju</h2>
+   <p>Na miejscu z całym zespołem, zdalnie w małej grupie albo indywidualnie, jeden na jeden.</p>
+  </div>
+  <div class="drogi">
+   <article class="droga">
+    <div class="luk"><div class="okno"><img src="img/lokal-640.webp" srcset="img/lokal-640.webp 640w, img/lokal-1000.webp 1000w" sizes="(max-width:900px) 90vw, 400px" width="640" height="800" loading="lazy" decoding="async" alt="Tatar z buraka na zielonym sosie z granitą"></div></div>
+    <h3>Warsztaty w Twoim lokalu</h3>
+    <p>Wybierasz temat, podajesz liczbę osób i miejsce, a ja przygotowuję program dopasowany do realiów Twojej kuchni. Tematy można łączyć, szkolenie prowadzę bezpośrednio u Ciebie.</p>
+    <a class="dalej" href="#tematy">Tematy warsztatów</a>
+   </article>
+   <article class="droga">
+    <div class="luk"><div class="okno"><img src="img/szkolenie-online-1000.webp" srcset="img/szkolenie-online-640.webp 640w, img/szkolenie-online-1000.webp 1000w, img/szkolenie-online-1600.webp 1600w" sizes="(max-width:900px) 160vw, 720px" width="1000" height="556" loading="lazy" decoding="async" alt="Rafał Grzegorzek prowadzi szkolenie z kalendarzem rocznym na ekranie" style="object-position:76% 50%"></div></div>
+    <h3>Szkolenia online na żywo</h3>
+    <p>Kameralne grupy do 12 osób na platformie ZOOM, bez dojazdów i noclegów. Pytania zadajesz na bieżąco, po szkoleniu dostajesz certyfikat i materiały.</p>
+    <a class="dalej" href="#online">Szkolenia online</a>
+   </article>
+   <article class="droga">
+    <div class="luk"><div class="okno"><img src="img/danie-26-480.webp" srcset="img/danie-26-480.webp 480w, img/danie-26-800.webp 800w" sizes="(max-width:900px) 90vw, 400px" width="480" height="640" loading="lazy" decoding="async" alt="Tatar z kaszą i ziołami na białym talerzu"></div></div>
+    <h3>Mentoring</h3>
+    <p>Dla szefów kuchni i kucharzy, którzy chcą osiągać więcej: lepsza organizacja kuchni, własne cele zawodowe i więcej czasu dla siebie.</p>
+    <a class="dalej" href="#mentoring">Jak wygląda mentoring</a>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section class="sek" id="tematy">
+ <div class="wrap tematy">
+  <div>
+   <span class="kreska"></span>
+   <h2>Tematy warsztatów w lokalu</h2>
+   <p>Każdy temat dostosowuję do Twojej karty i zespołu. Możesz wybrać jeden albo połączyć kilka w jeden program.</p>
+   <div class="lista-t" style="margin-top:30px">
+    <div class="grupa">
+     <h3>Dla kuchni</h3>
+     <ul><li>Fine dining</li><li>Kuchnia wegańska i wegetariańska</li><li>Dziczyzna</li><li>Steki i wołowina</li><li>Owoce morza</li><li>Kuchnia molekularna</li><li>Grill i BBQ</li><li>Sushi, poziom 1</li><li>Sushi omakase, poziom 2</li></ul>
+    </div>
+    <div class="grupa">
+     <h3>Desery i dania</h3>
+     <ul><li>Nowoczesne desery restauracyjne i kawiarniane</li><li>Desery bufetowe i bankietowe</li><li>Foodsharing, dania do dzielenia się</li><li>Dania pudełkowe</li></ul>
+     <h3 style="margin-top:26px">Żywienie zbiorowe</h3>
+     <ul><li>Posiłki pracownicze</li><li>Szpitale i placówki medyczne</li></ul>
+     <h3 style="margin-top:26px">Obsługa gościa</h3>
+     <ul><li>Kelner, obsługa gości</li><li>Aktywna sprzedaż w restauracji</li><li>Profesjonalny barman</li></ul>
+    </div>
+   </div>
+  </div>
+  <figure class="foto-r">
+   <img src="img/zespoly-960.webp" srcset="img/zespoly-960.webp 960w, img/zespoly-1920.webp 1920w" sizes="(max-width:900px) 92vw, 560px" width="960" height="540" loading="lazy" decoding="async" alt="Zespoły kuchni i restauracji po szkoleniach ChefSapiens">
+   <figcaption>Zespoły po szkoleniach ChefSapiens.</figcaption>
+   <a class="btn btn-c" href="#kontakt" style="margin-top:28px">Zapytaj o warsztaty u siebie</a>
+  </figure>
+ </div>
+</section>
+
+<section class="sek szara" id="online">
+ <div class="wrap online">
+  <div>
+   <span class="kreska"></span>
+   <h2>Szef Kuchni - Pełen Pakiet Kompetencji</h2>
+   <p>Szkolenie online, w którym opanujesz 10 kluczowych umiejętności szefa kuchni: zarządzanie zespołem, kontrolę kosztów, analizę finansową, rozwój menu i wiele więcej.</p>
+   <div class="fakty">
+    <div><h3>Grupy do 12 osób</h3><p>Czas na pytania i natychmiastowe wskazówki.</p></div>
+    <div><h3>Certyfikat</h3><p>Potwierdzenie zdobytych kompetencji po ukończeniu.</p></div>
+    <div><h3>Materiały</h3><p>E-booki, checklisty, wzory receptur, nagrania wideo.</p></div>
+    <div><h3>ZOOM, bez instalacji</h3><p>Dołączasz z linku, który przychodzi mailem.</p></div>
+   </div>
+   <a class="btn btn-c" href="#kontakt">Zapisz się na szkolenie</a>
+  </div>
+  <div class="grupa">
+   <h3>Szkolenia online</h3>
+   <ul><li>Szef kuchni jako lider</li><li>Przywództwo, komunikacja i zespół</li><li>Komunikacja i radzenie sobie ze stresem</li><li>Zarządzanie zespołem kuchennym</li><li>Organizacja, koszty i efektywność operacyjna</li><li>Koszty surowca i receptury, kontrola food costu</li><li>Koszty personelu i organizacja pracy w kuchni</li><li>Koszty operacyjne i budżet w gastronomii</li><li>Strategie kulinarne: surowiec, techniki, smak, prezentacja</li><li>Bezpieczeństwo żywności i higiena</li><li>Strategia, standardy i zrównoważony rozwój</li><li>Kuchnia i współpraca z innymi działami</li><li>AI w gastronomii</li></ul>
+  </div>
+ </div>
+</section>
+
+<section class="sek" id="talerze">
+ <div class="wrap">
+  <div class="glowa" style="margin-bottom:24px">
+   <h2>Na talerzu</h2>
+   <p>Dania z kuchni ChefSapiens. Przesuń palcem albo myszą.</p>
+  </div>
+  <ul class="tasma" id="tasma-d" aria-label="Galeria dań">
+   <li><div class="luk"><div class="okno"><img src="img/danie-14-480.webp" srcset="img/danie-14-480.webp 480w, img/danie-14-800.webp 800w" sizes="(max-width:767px) 240px, 330px" width="480" height="640" loading="lazy" decoding="async" alt="Ryba z zieloną sałatką i oliwą ziołową"></div></div></li>
+   <li><div class="luk"><div class="okno"><img src="img/danie-16-480.webp" srcset="img/danie-16-480.webp 480w, img/danie-16-800.webp 800w" sizes="(max-width:767px) 240px, 330px" width="480" height="640" loading="lazy" decoding="async" alt="Danie z kwiatami jadalnymi i sosem"></div></div></li>
+   <li><div class="luk"><div class="okno"><img src="img/danie-17-480.webp" srcset="img/danie-17-480.webp 480w, img/danie-17-800.webp 800w" sizes="(max-width:767px) 240px, 330px" width="480" height="640" loading="lazy" decoding="async" alt="Ryba z musem z dyni i kruszonką"></div></div></li>
+   <li><div class="luk"><div class="okno"><img src="img/danie-10-480.webp" srcset="img/danie-10-480.webp 480w, img/danie-10-800.webp 800w" sizes="(max-width:767px) 240px, 330px" width="480" height="640" loading="lazy" decoding="async" alt="Danie z sosem i świeżymi ziołami"></div></div></li>
+   <li><div class="luk"><div class="okno"><img src="img/danie-19-480.webp" srcset="img/danie-19-480.webp 480w, img/danie-19-800.webp 800w" sizes="(max-width:767px) 240px, 330px" width="480" height="640" loading="lazy" decoding="async" alt="Wołowina z sosem i smażoną cebulką"></div></div></li>
+   <li><div class="luk"><div class="okno"><img src="img/danie-11-480.webp" srcset="img/danie-11-480.webp 480w, img/danie-11-800.webp 800w" sizes="(max-width:767px) 240px, 330px" width="480" height="640" loading="lazy" decoding="async" alt="Żółtko na zielonym sosie z ziołami"></div></div></li>
+   <li><div class="luk"><div class="okno"><img src="img/danie-20-480.webp" srcset="img/danie-20-480.webp 480w, img/danie-20-800.webp 800w" sizes="(max-width:767px) 240px, 330px" width="480" height="640" loading="lazy" decoding="async" alt="Kaczka z sosem z owoców"></div></div></li>
+   <li><div class="luk"><div class="okno"><img src="img/danie-22-480.webp" srcset="img/danie-22-480.webp 480w, img/danie-22-800.webp 800w" sizes="(max-width:767px) 240px, 330px" width="480" height="640" loading="lazy" decoding="async" alt="Danie na sosie pomidorowym z kwiatem"></div></div></li>
+   <li><div class="luk"><div class="okno"><img src="img/danie-18-480.webp" srcset="img/danie-18-480.webp 480w, img/danie-18-800.webp 800w" sizes="(max-width:767px) 240px, 330px" width="480" height="640" loading="lazy" decoding="async" alt="Ryba z warzywami i sosem"></div></div></li>
+   <li><div class="luk"><div class="okno"><img src="img/danie-21-480.webp" srcset="img/danie-21-480.webp 480w, img/danie-21-800.webp 800w" sizes="(max-width:767px) 240px, 330px" width="480" height="640" loading="lazy" decoding="async" alt="Udko z kruszonką i purée"></div></div></li>
+   <li><div class="luk"><div class="okno"><img src="img/danie-23-480.webp" srcset="img/danie-23-480.webp 480w, img/danie-23-800.webp 800w" sizes="(max-width:767px) 240px, 330px" width="480" height="640" loading="lazy" decoding="async" alt="Danie na sosie z dyni z kiełkami"></div></div></li>
+   <li><div class="luk"><div class="okno"><img src="img/danie-24-480.webp" srcset="img/danie-24-480.webp 480w, img/danie-24-800.webp 800w" sizes="(max-width:767px) 240px, 330px" width="480" height="640" loading="lazy" decoding="async" alt="Danie z ziemniakami i zieleniną"></div></div></li>
+   <li><div class="luk"><div class="okno"><img src="img/danie-25-480.webp" srcset="img/danie-25-480.webp 480w, img/danie-25-800.webp 800w" sizes="(max-width:767px) 240px, 330px" width="480" height="640" loading="lazy" decoding="async" alt="Sałatka z kwiatami jadalnymi"></div></div></li>
+   <li><div class="luk"><div class="okno"><img src="img/danie-13-480.webp" srcset="img/danie-13-480.webp 480w, img/danie-13-800.webp 800w" sizes="(max-width:767px) 240px, 330px" width="480" height="640" loading="lazy" decoding="async" alt="Sosy i dodatki w miseczkach"></div></div></li>
+  </ul>
+  <div class="tasma-nav"><button class="strz" data-cel="tasma-d" data-kier="-1" aria-label="Poprzednie zdjęcia"><svg viewBox="0 0 20 20" fill="none" stroke="#1A1A1A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12.5 4 6.5 10l6 6"/></svg></button><button class="strz" data-cel="tasma-d" data-kier="1" aria-label="Następne zdjęcia"><svg viewBox="0 0 20 20" fill="none" stroke="#1A1A1A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m7.5 4 6 6-6 6"/></svg></button></div>
+ </div>
+</section>
+
+<section class="sek ciemna" id="mentoring">
+ <div class="wrap mentor">
+  <div class="luk"><div class="okno"><img src="img/rafal-1000.webp" srcset="img/rafal-640.webp 640w, img/rafal-1000.webp 1000w, img/rafal-1400.webp 1400w" sizes="(max-width:900px) 90vw, 520px" width="1000" height="941" loading="lazy" decoding="async" alt="Rafał Grzegorzek, ChefSapiens"></div></div>
+  <div>
+   <h2>Mentoring dla szefów kuchni i kucharzy</h2>
+   <p>Jesteś szefem kuchni albo kucharzem i chcesz osiągać więcej? W mentoringu rozwijasz umiejętności, porządkujesz pracę kuchni i krok po kroku realizujesz swoje cele zawodowe. Czas poświęcony na rozwój wraca lepszymi wynikami i większą ilością czasu dla siebie.</p>
+   <p class="cytat">W mentoringu najważniejsza jest Twoja gotowość do zmiany i rozwoju. To Ty decydujesz, jak daleko chcesz zajść, ja pomagam Ci wytyczyć drogę i wspieram na każdym etapie.</p>
+   <p class="podpis">Rafał Grzegorzek</p>
+   <a class="btn btn-o" href="#kontakt">Porozmawiajmy o mentoringu</a>
+  </div>
+ </div>
+</section>
+
+<section class="sek szara" id="staze">
+ <div class="wrap staz">
+  <img src="img/staze-600.webp" srcset="img/staze-600.webp 600w, img/staze-1080.webp 1080w" sizes="(max-width:900px) 92vw, 560px" width="600" height="600" loading="lazy" decoding="async" alt="Szefowie kuchni, którzy przyjmują stażystów">
+  <div>
+   <span class="kreska"></span>
+   <h2>Zaplanuj swój staż</h2>
+   <p>Poznaj szefów kuchni, którzy otwierają drzwi swojej kuchni dla stażystów: w restauracjach, hotelach i piekarniach. Każdy staż to nowe techniki, inna kuchnia i kontakty, które procentują przy kolejnych ofertach pracy.</p>
+   <p>Im więcej różnych staży odbędziesz, tym pewniej czujesz się w każdej kuchni i tym mocniejsza jest Twoja marka osobista.</p>
+   <a class="btn btn-c" href="#kontakt" style="margin-top:12px">Zapytaj o staż</a>
+  </div>
+ </div>
+</section>
+
+<section class="sek">
+ <div class="wrap trzy">
+  <article>
+   <h3>ChefSapiens Kariera</h3>
+   <p>Łączę kadrę zarządzającą gastronomii z pracodawcami, którzy szukają doświadczonych liderów. Selektywne i poufne rekrutacje wyłącznie na stanowiska kierownicze.</p>
+  </article>
+  <article>
+   <h3>Gastro bez nałogów</h3>
+   <p>Wsparcie dla Ciebie, bliskiej osoby, kolegi z pracy albo pracodawcy, który nie wie, jak reagować na problem uzależnień w branży gastronomicznej.</p>
+  </article>
+  <article>
+   <div class="ebook">
+    <img src="img/ebook-600.webp" width="600" height="600" loading="lazy" decoding="async" alt="E-book Konkursy kulinarne, praktyczny przewodnik dla uczestników">
+    <div>
+     <h3>Konkursy kulinarne</h3>
+     <p>Praktyczny przewodnik dla uczestników, oparty na doświadczeniach i rozmowach z szefami kuchni, jurorami i uczestnikami konkursów.</p>
+    </div>
+   </div>
+  </article>
+ </div>
+</section>
+
+<section class="sek szara" id="opinie">
+ <div class="wrap">
+  <div class="glowa" style="margin-bottom:24px"><h2>Nie tylko słowa, prawdziwe historie</h2></div>
+  <ul class="tasma opinie" id="tasma-o" aria-label="Opinie">
+   <li><blockquote>Bardzo polecam ChefSapiens, wiedza i jej przekaz na szkoleniach stoją na najwyższym poziomie. Nietuzinkowe i nowoczesne podejście do kuchni oraz dobór składników do dań zaskakuje i na nowo wytycza trendy i smak. Dziękuję za tę przygodę kulinarną, Chef.</blockquote><cite>Łukasz Antoszczyszym</cite></li>
+   <li><blockquote>Jestem świeżo po szkoleniu „fine dining”. Jestem pod wrażeniem profesjonalizmu szefa Rafała, tego, jaką wiedzę posiada i w jaki sposób potrafi ją przekazać. Obszernie opisane receptury, fartuchy z logo, doświetlony kącik do zdjęć dań, rozdzielenie zadań dla uczestników. Polecam w stu procentach!</blockquote><cite>Łukasz Wojtas</cite></li>
+   <li><blockquote>W dniu dzisiejszym odbyliśmy szkolenie z Panem Rafałem, było to najbardziej merytoryczne szkolenie, w jakim miałam przyjemność uczestniczyć. Załoga restauracji nabrała motywacji na nowo. Szczerze polecam!</blockquote><cite>Olga Lorenc</cite></li>
+   <li><blockquote>Serdecznie polecam wszystkim, którzy chcą poszerzyć swoją wiedzę gastronomiczną. Odbyłam staż pod opieką firmy ChefSapiens, było to niezwykle wartościowe doświadczenie. Zdobyłam ogrom wiedzy, która pozwoli rozwinąć moją nową pasję.</blockquote><cite>Karolina Pawłowicz</cite></li>
+   <li><blockquote>Narzędzie, które zakupiłem, bardzo ułatwiło mi pracę i pozwala na lepszą kontrolę nad cenami oraz FC karty menu. Ze strony Rafała pełen profesjonalizm oraz pomoc na każdym etapie, przed zakupem i po zakupie.</blockquote><cite>Marcin Kosmala</cite></li>
+   <li><blockquote>Profesjonalizm, pasja i ogromna wiedza kulinarna, współpraca z ChefSapiens to czysta przyjemność. Świetne podejście do szkoleń i realne wsparcie dla zespołów gastronomicznych. Zdecydowanie polecam!</blockquote><cite>Bartłomiej Pawlikowski</cite></li>
+   <li><blockquote>Ciekawy i bardzo rozwinięty e-book konkursowy. Opisuje całość przygotowań do konkursu i porusza aspekty pracy podczas konkursu, bardzo polecam.</blockquote><cite>Dawid Cieśliński</cite></li>
+  </ul>
+  <div class="tasma-nav"><button class="strz" data-cel="tasma-o" data-kier="-1" aria-label="Poprzednie opinie"><svg viewBox="0 0 20 20" fill="none" stroke="#1A1A1A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12.5 4 6.5 10l6 6"/></svg></button><button class="strz" data-cel="tasma-o" data-kier="1" aria-label="Następne opinie"><svg viewBox="0 0 20 20" fill="none" stroke="#1A1A1A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m7.5 4 6 6-6 6"/></svg></button></div>
+  <h2 style="margin:clamp(56px,6vw,90px) 0 10px;font-size:clamp(24px,2.4vw,32px);text-align:center">Zaufali mi</h2>
+  <p style="text-align:center;margin-bottom:32px">Dziękuję za zaufanie i wspólną pracę nad rozwojem gastronomii.</p>
+  <ul class="loga">
+   <li><img src="img/logo-31.webp" width="225" height="225" loading="lazy" decoding="async" alt="Aqua Zdrój Wałbrzych"></li>
+   <li><img src="img/logo-32.webp" width="360" height="360" loading="lazy" decoding="async" alt="La Maddalena"></li>
+   <li><img src="img/logo-33.webp" width="225" height="225" loading="lazy" decoding="async" alt="Zalesie"></li>
+   <li><img src="img/logo-34.webp" width="225" height="225" loading="lazy" decoding="async" alt="Zajazd Bartnik"></li>
+   <li><img src="img/logo-35.webp" width="225" height="225" loading="lazy" decoding="async" alt="Spot"></li>
+   <li><img src="img/logo-36.webp" width="225" height="225" loading="lazy" decoding="async" alt="Gusto"></li>
+   <li><img src="img/logo-37.webp" width="225" height="225" loading="lazy" decoding="async" alt="Pałac Warlity"></li>
+   <li><img src="img/logo-38.webp" width="360" height="360" loading="lazy" decoding="async" alt="Pocztowa 13"></li>
+   <li><img src="img/logo-39.webp" width="250" height="156" loading="lazy" decoding="async" alt="Wierzbno Catering"></li>
+   <li><img src="img/logo-40.webp" width="225" height="225" loading="lazy" decoding="async" alt="Kosówka"></li>
+   <li><img src="img/logo-41.webp" width="360" height="346" loading="lazy" decoding="async" alt="Restauracja Bajka"></li>
+   <li><img src="img/logo-42.webp" width="360" height="337" loading="lazy" decoding="async" alt="Śniadaniowcy"></li>
+   <li><img src="img/logo-43.webp" width="292" height="251" loading="lazy" decoding="async" alt="Hotel Trio Białystok"></li>
+   <li><img src="img/logo-44.webp" width="360" height="360" loading="lazy" decoding="async" alt="Restauracja Rokola"></li>
+   <li><img src="img/logo-45.webp" width="360" height="360" loading="lazy" decoding="async" alt="Fundacja Bonadomus"></li>
+   <li><img src="img/logo-46.webp" width="360" height="158" loading="lazy" decoding="async" alt="Poezja"></li>
+   <li><img src="img/logo-47.webp" width="360" height="360" loading="lazy" decoding="async" alt="Logo B"></li>
+   <li><img src="img/logo-48.webp" width="360" height="360" loading="lazy" decoding="async" alt="Wiesz co jesz"></li>
+  </ul>
+ </div>
+</section>
+
+<section class="sek" id="kontakt">
+ <div class="wrap kontakt">
+  <div>
+   <span class="kreska"></span>
+   <h2>Masz pytanie? Napisz do mnie</h2>
+   <p>Napisz, jakie szkolenie Cię interesuje, dla ilu osób i gdzie. Odpowiem z propozycją programu.</p>
+   <ul class="dane">
+    <li><span>Telefon</span><a href="tel:+48505377547">505 377 547</a></li>
+    <li><span>E-mail</span><a href="mailto:chefsapiens@gmail.com">chefsapiens@gmail.com</a></li>
+    <li><span>Firma</span><div>Chefsapiens Rafał Grzegorzek<br>ul. Boczna 5/7, 58-310 Szczawno-Zdrój<br>NIP 6423091705</div></li>
+   </ul>
+  </div>
+  <form id="form" novalidate>
+   <label for="f-mail">Twój adres e-mail</label>
+   <input id="f-mail" type="email" autocomplete="email" required>
+   <label for="f-lokal">Nazwa lokalu i miejscowość</label>
+   <input id="f-lokal" type="text" autocomplete="organization">
+   <label for="f-wiad">Wiadomość</label>
+   <textarea id="f-wiad" placeholder="Jakie szkolenie Cię interesuje, liczba osób, termin"></textarea>
+   <label class="zgoda"><input type="checkbox" required> Wyrażam zgodę na przetwarzanie moich danych w celu odpowiedzi na wiadomość.</label>
+   <button class="btn btn-m" type="submit">Wyślij wiadomość</button>
+   <p class="info-f" id="info-f" role="status"></p>
+  </form>
+ </div>
+</section>
+</main>
+
+<footer class="stopka">
+ <div class="wrap">
+  <div class="gora">
+   <div>
+    <a class="logo" href="./" aria-label="ChefSapiens - strona główna"><svg viewBox="0 0 1398 641" aria-hidden="true"><use href="#logo"/></svg></a>
+    <p style="margin-top:18px;max-width:340px">Szkolenia, mentoring i staże dla szefów kuchni, kucharzy i entuzjastów kulinarnych.</p>
+   </div>
+   <div><h3>Szkolenia</h3><ul><li><a href="#tematy">W Twoim lokalu</a></li><li><a href="#online">Online</a></li><li><a href="#mentoring">Mentoring</a></li><li><a href="#staze">Staże</a></li></ul></div>
+   <div><h3>Kontakt</h3><ul><li><a href="tel:+48505377547">505 377 547</a></li><li><a href="mailto:chefsapiens@gmail.com">chefsapiens@gmail.com</a></li><li>ul. Boczna 5/7</li><li>58-310 Szczawno-Zdrój</li></ul></div>
+   <div><h3>Social media</h3><ul><li><a href="https://www.facebook.com/profile.php?id=100063476379916" rel="noopener">Facebook</a></li><li><a href="https://instagram.com/chefsapiens.pl" rel="noopener">Instagram</a></li><li><a href="https://www.linkedin.com/company/chefsapiens/" rel="noopener">LinkedIn</a></li><li><a href="https://youtube.com/@chefsapiens" rel="noopener">YouTube</a></li></ul></div>
+  </div>
+  <div class="dol">
+   <span>&copy; 2026 ChefSapiens&reg;</span>
+   <nav aria-label="Dokumenty"><a href="#kontakt">Polityka prywatności</a><a href="#kontakt">Regulamin</a></nav>
+   <a class="wylinka-badge" href="https://wylinka.pl/?utm_source=chefsapiens.pl&amp;utm_medium=stopka&amp;utm_campaign=wykonanie" rel="noopener" title="Strona wykonana przez Wylinka"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="currentColor"><path d="M9.8 22.8l-1.2-7.9 2.2-3.7 15.5 4.6-.5 1.5-7.2 5.5 4.7 15.6 5-15.6 7 0 4.1 12.7-4.2-.9-2.6 1.8-.8-2.2-5.3 15.6-4.3 0 .4 .2-2.1 2.8-1.3-1.1 1.1-1.4-3.1 .2-.1-1.7 2.2-.1-5.7-16.5-4.8 .6-.8 3.1 0 .5-.3 .5 .8 2.2-1.6 .5-.4-1.3-.8 1.6-1.5-.8 .8-1.6-1.4 .6-.6-1.6 2.3-.8 .2-.4 1.3-4.8 5.9-.8-2.4-6.9zM15.2 13.7l-.1-.4-.4 .8-.1 .8 .1 1 .1 .4 .3 .7 .3-.9 .1-.7 0-.8z"/><path class="wy-pod" d="M37.1 49.8l-4.5-13.3 2.6-1.8 4.2 .9 .9 2.8 3-9.7 0-.5 .1-.8 3.2-8.4 .5-1 .6-1 .9-1.1 1.3-1 1.1-.7 1.4-.5 1.4-.3 .7 0 .9 0 1.2 .3 1.4 .6 .8 .5 .7 .7 .6 .7 .5 .9 .3 .9 .1 .9 0 .8-.2 .9-.5 .9-.5 .6-.7 .5-.7 .3-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.6-.1-.6-.3-.7-.4-.5-.4-.4-.5-.3-.6-.3-.7 0-.7 .1-.6 .1-.5 .4-.5 .5-.3 .5-.2 .7-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1-2.1-2.8 .4-.2z"/><path class="wy-old" d="M40.8 50l.4-.2-4.1 0-4.2-12.5 2.5-1.7 4.3 .9 .6 1.9 .6-1.6 0-.3 2.4-7.8 0-.5 .1-.8 3.2-8.4 .4-.8 .6-.9 .9-1.2 .9-.9 1.3-.8 1.4-.6 1.2-.3 1.4-.1 1.3 .1 .6 .2 .8 .3 1.1 .6 .9 .7 .7 .9 .5 .9 .3 .9 .1 1.1-.1 .9-.3 .9-.4 .7-.6 .7-.6 .4-.6 .2-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.5-.1-.6-.2-.6-.3-.5-.4-.5-.5-.3-.6-.3-.7-.1-.6 0-.6 .1-.6 .3-.6 .5-.3 .4-.2 .5-.1 .5-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1zM49.6 17.1l.6 1.7-1.5 1.9 .4 .4 1.8-2.1-.7-2.1zM48.1 28.3l.5 1.8-1.7 1.8 .4 .4 1.9-2-.6-2.2zM37.9 41.7l1.7-1.5-.4-.4-1.7 1.4zM42.6 38.7l-1.5 2.8 1.1 2-1.3 2.6 .5 .2 1.5-2.8-1.1-2 1.4-2.5z"/></svg><span>wykonanie: <b>Wylinka</b></span></a>
+  </div>
+ </div>
+</footer>
+<script>
+(function(){
+var h=document.getElementById('hdr'),b=document.getElementById('burger'),n=document.getElementById('nav');
+addEventListener('scroll',function(){h.classList.toggle('cien',scrollY>8)},{passive:true});
+b.addEventListener('click',function(){var o=document.body.classList.toggle('menu-otw');b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Zamknij menu':'Otwórz menu')});
+n.addEventListener('click',function(e){if(e.target.tagName==='A')document.body.classList.remove('menu-otw')});
+document.querySelectorAll('.tasma').forEach(function(t){
+ var x0,s0,ruch=false,wcis=false;
+ t.addEventListener('pointerdown',function(e){if(e.pointerType!=='mouse')return;wcis=true;ruch=false;x0=e.clientX;s0=t.scrollLeft});
+ addEventListener('pointermove',function(e){if(!wcis)return;var d=e.clientX-x0;if(Math.abs(d)>4){ruch=true;t.classList.add('ciag')}t.scrollLeft=s0-d});
+ addEventListener('pointerup',function(){if(!wcis)return;wcis=false;t.classList.remove('ciag')});
+ t.addEventListener('click',function(e){if(ruch){e.preventDefault();ruch=false}},true);
+});
+document.querySelectorAll('.strz').forEach(function(s){s.addEventListener('click',function(){var t=document.getElementById(s.dataset.cel),li=t.querySelector('li');t.scrollBy({left:(li.offsetWidth+22)*(+s.dataset.kier),behavior:'smooth'})})});
+document.getElementById('form').addEventListener('submit',function(e){e.preventDefault();document.getElementById('info-f').textContent='To podgląd strony, formularz zacznie wysyłać wiadomości po wdrożeniu.'});
+})();
+</script>
+</body>
+</html>
